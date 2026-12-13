@@ -1,0 +1,16 @@
+name = "maxi-mall-bd-cms"
+main = "worker.js"
+compatibility_date = "2026-12-14"
+
+[assets]
+directory = "./public"
+binding = "ASSETS"
+not_found_handling = "single-page-application"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "maxi-mall-bd-db"
+database_id = "b93f92c1-d693-4193-8e05-dd6bfea18cc3"
+
+[vars]
+ENVIRONMENT = "production"
